@@ -1,0 +1,4 @@
+# Dry-run mode needs nothing. Live control needs:
+# pyautogui>=0.9.54
+# Tests need:
+# pytest>=8.0
